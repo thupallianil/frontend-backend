@@ -1,0 +1,4 @@
+[
+{"hallticket":"1234001","name":"Student 1","status":"PASS","subjects":{"English":78,"Maths":82,"Physics":72,"Chemistry":80,"Biology":77}},
+{"hallticket":"1234002","name":"Student 2","status":"FAIL","subjects":{"English":30,"Maths":28,"Physics":22,"Chemistry":35,"Biology":25}}
+]
